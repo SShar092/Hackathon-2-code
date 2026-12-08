@@ -31,14 +31,7 @@
         "id": "d4f3b2cc-2320-4e95-b61f-645192ead76c",
         "amount": 13.0,
         "category": "Food",
-        "date": "2026-12-05",
-        "description": ""
-    },
-    {
-        "id": "4a6e9d73-38d2-4837-bde0-b038f2c1041f",
-        "amount": 40.0,
-        "category": "Entertainment",
-        "date": "2026-12-07",
-        "description": "movies"
+        "date": "2026-11-30",
+        "description": "cost 30 instead of original 25"
     }
 ]
