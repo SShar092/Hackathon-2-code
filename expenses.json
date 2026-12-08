@@ -1,9 +1,44 @@
 [
     {
-        "id": "be3bb7c1-8659-4361-87ca-bd3958cf408b",
-        "amount": 30.0,
+        "id": "27a56c03-9e88-4386-8724-b7e8f4a43bd2",
+        "amount": 20.0,
+        "category": "Education",
+        "date": "2026-12-05",
+        "description": ""
+    },
+    {
+        "id": "9fec992f-c80a-4b57-a479-fc9edbb80c20",
+        "amount": 35.0,
         "category": "Food",
-        "date": "2026-11-30",
-        "description": "cost 30 instead of original 25"
+        "date": "2026-12-05",
+        "description": ""
+    },
+    {
+        "id": "26810e12-6282-4b93-a4d5-120bc66d9fa3",
+        "amount": 11.0,
+        "category": "Food",
+        "date": "2026-12-05",
+        "description": ""
+    },
+    {
+        "id": "ba8cc7f3-f5e1-48bc-929b-b6a9775d442b",
+        "amount": 0.0,
+        "category": "Food",
+        "date": "2026-12-05",
+        "description": ""
+    },
+    {
+        "id": "d4f3b2cc-2320-4e95-b61f-645192ead76c",
+        "amount": 13.0,
+        "category": "Food",
+        "date": "2026-12-05",
+        "description": ""
+    },
+    {
+        "id": "4a6e9d73-38d2-4837-bde0-b038f2c1041f",
+        "amount": 40.0,
+        "category": "Entertainment",
+        "date": "2026-12-07",
+        "description": "movies"
     }
 ]
